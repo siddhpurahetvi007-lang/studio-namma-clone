@@ -60,8 +60,3 @@ studio-nama-clone/
 
 This is a student project made for learning purposes only. All design credit belongs to the original Studio Nama website.
 
-## License
-
-Personal learning project. Add a license file if you plan to share or reuse it.
-````
-````
